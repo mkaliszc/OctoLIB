@@ -28,9 +28,9 @@ obj/%.o: src/%.c
 	@$(CC) $(CFLAGS) -c $< -o $@
 
 $(NAME): $(OBJS)
-	@echo "Creating library..."
+	@printf "Creating library...\n"
 	@$(AR) -rcs $@ $^
-	@echo "$(GREEN)SUCCESS"
+	@printf "$(GREEN)SUCCESS\n"
 
 clean:
 	@rm -rf obj
